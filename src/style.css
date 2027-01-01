@@ -1,0 +1,17 @@
+html,
+body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+canvas {
+  display: block;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+}
+
+canvas.ready {
+  opacity: 1;
+}
